@@ -76,10 +76,6 @@ every reactive maintenance call is a quantifiable inefficiency with an AI-addres
 
 ## Background
 
-- **Nomet S.L.** — Oficial 1a, Mecanizado de Precision | 8 years
-  - Programming and operation of Mazak multi-axis CNC machines
-  - Responsible for dimensional quality on aerospace-grade components
-  - Tolerance control to +/-0.005mm on production runs
 - **AI Systems** — Self-directed intensive training | 2025
   - Designed and deployed multi-agent architectures from scratch
   - Production deployments on Google Cloud Run with live API integrations
